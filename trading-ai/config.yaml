@@ -1,0 +1,7 @@
+train:
+  seq_len: 32
+  batch_size: 64
+  epochs: 5
+  lr: 0.001
+server:
+  port: 8000

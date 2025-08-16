@@ -1,0 +1,4 @@
+2025-08-16 18:44:35,621 INFO train Epoch 1/1 loss=0.727367
+2025-08-16 18:44:35,641 INFO train Saved model_gpu_smoke.pt and scaler_gpu_smoke.pt
+2025-08-16 18:52:52,252 INFO train Epoch 1/1 loss=0.701864
+2025-08-16 18:52:52,264 INFO train Saved model_fresh.pt and scaler_fresh.pt

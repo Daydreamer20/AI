@@ -1,0 +1,7 @@
+{
+  "symbol": "AAPL",
+  "timeframe": "15",
+  "price": 174.23,
+  "message": "my custom alert payload",
+  "when": "2025-08-16T12:34:56Z"
+}

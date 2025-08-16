@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "model": "model_fresh.pt",
+    "device": "cuda",
+    "seq_len": 32,
+    "input_size": 7
+  },
+  "results": [
+    {
+      "batch_size": 1,
+      "device": "cuda",
+      "iters": 200,
+      "warmup": 20,
+      "mean_s": 0.0015838684999471297,
+      "std_s": 0.0004617703838759488,
+      "median_s": 0.001374999999825377,
+      "throughput_samples_per_s": 631.3655458350112
+    },
+    {
+      "batch_size": 2,
+      "device": "cuda",
+      "iters": 200,
+      "warmup": 20,
+      "mean_s": 0.0017685419999816077,
+      "std_s": 0.00041650116237809036,
+      "median_s": 0.0016202999995584833,
+      "throughput_samples_per_s": 1130.8750371892777
+    },
+    {
+      "batch_size": 4,
+      "device": "cuda",
+      "iters": 200,
+      "warmup": 20,
+      "mean_s": 0.0016843254999821511,
+      "std_s": 0.0005162954146538859,
+      "median_s": 0.0014835500005574431,
+      "throughput_samples_per_s": 2374.8378802330003
+    },
+    {
+      "batch_size": 8,
+      "device": "cuda",
+      "iters": 200,
+      "warmup": 20,
+      "mean_s": 0.0016797315000167145,
+      "std_s": 0.00043845920435286654,
+      "median_s": 0.0016015499995774007,
+      "throughput_samples_per_s": 4762.665937931386
+    },
+    {
+      "batch_size": 16,
+      "device": "cuda",
+      "iters": 200,
+      "warmup": 20,
+      "mean_s": 0.0014969479999672331,
+      "std_s": 0.0003337793110554252,
+      "median_s": 0.0014061000001674984,
+      "throughput_samples_per_s": 10688.414026639686
+    },
+    {
+      "batch_size": 32,
+      "device": "cuda",
+      "iters": 200,
+      "warmup": 20,
+      "mean_s": 0.0016322919999674924,
+      "std_s": 0.0005506419715109959,
+      "median_s": 0.0014551499998560757,
+      "throughput_samples_per_s": 19604.335499185985
+    },
+    {
+      "batch_size": 64,
+      "device": "cuda",
+      "iters": 200,
+      "warmup": 20,
+      "mean_s": 0.0016973330000109854,
+      "std_s": 0.0004887145429696914,
+      "median_s": 0.0015185999991444987,
+      "throughput_samples_per_s": 37706.21321778683
+    }
+  ]
+}
